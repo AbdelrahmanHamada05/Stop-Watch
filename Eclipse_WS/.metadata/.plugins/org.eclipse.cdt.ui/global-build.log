@@ -1,0 +1,145 @@
+17:24:13 **** Build of configuration Debug for project Mini_Project_2 ****
+make all 
+Building file: ../stopWatch.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"stopWatch.d" -MT"stopWatch.o" -c -o "stopWatch.o" "../stopWatch.c"
+In file included from ../stopWatch.c:2:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../stopWatch.c
+ 
+Building target: Mini_Project_2.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_2.map -mmcu=atmega32 -o "Mini_Project_2.elf"  ./stopWatch.o   
+Finished building target: Mini_Project_2.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_2.elf  >"Mini_Project_2.lss"
+Finished building: Mini_Project_2.lss
+ 
+Create Flash image (ihex format)
+avr-objcopy -R .eeprom -R .fuse -R .lock -R .signature -O ihex Mini_Project_2.elf  "Mini_Project_2.hex"
+Finished building: Mini_Project_2.hex
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_2.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    8192 bytes (25.0% Full)
+(.text + .data + .bootloader)
+
+Data:         13 bytes (0.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:24:16 **** Incremental Build of configuration Debug for project Mini_Project_2 ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_2.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    8192 bytes (25.0% Full)
+(.text + .data + .bootloader)
+
+Data:         13 bytes (0.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:24:37 **** Incremental Build of configuration Debug for project Mini_Project_2 ****
+make all 
+Building file: ../stopWatch.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"stopWatch.d" -MT"stopWatch.o" -c -o "stopWatch.o" "../stopWatch.c"
+In file included from ../stopWatch.c:2:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../stopWatch.c
+ 
+Building target: Mini_Project_2.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_2.map -mmcu=atmega32 -o "Mini_Project_2.elf"  ./stopWatch.o   
+Finished building target: Mini_Project_2.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_2.elf  >"Mini_Project_2.lss"
+Finished building: Mini_Project_2.lss
+ 
+Create Flash image (ihex format)
+avr-objcopy -R .eeprom -R .fuse -R .lock -R .signature -O ihex Mini_Project_2.elf  "Mini_Project_2.hex"
+Finished building: Mini_Project_2.hex
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_2.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    8192 bytes (25.0% Full)
+(.text + .data + .bootloader)
+
+Data:         13 bytes (0.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:26:06 **** Incremental Build of configuration Debug for project Mini_Project_2 ****
+make all 
+Building file: ../stopWatch.c
+Invoking: AVR Compiler
+avr-gcc -Wall -g2 -gstabs -O0 -fpack-struct -fshort-enums -ffunction-sections -fdata-sections -std=gnu99 -funsigned-char -funsigned-bitfields -mmcu=atmega32 -DF_CPU=16000000UL -MMD -MP -MF"stopWatch.d" -MT"stopWatch.o" -c -o "stopWatch.o" "../stopWatch.c"
+In file included from ../stopWatch.c:2:
+c:/winavr-20100110/lib/gcc/../../avr/include/util/delay.h:90:3: warning: #warning "Compiler optimizations disabled; functions from <util/delay.h> won't work as designed"
+Finished building: ../stopWatch.c
+ 
+Building target: Mini_Project_2.elf
+Invoking: AVR C Linker
+avr-gcc -Wl,-Map,Mini_Project_2.map -mmcu=atmega32 -o "Mini_Project_2.elf"  ./stopWatch.o   
+Finished building target: Mini_Project_2.elf
+ 
+Invoking: AVR Create Extended Listing
+avr-objdump -h -S Mini_Project_2.elf  >"Mini_Project_2.lss"
+Finished building: Mini_Project_2.lss
+ 
+Create Flash image (ihex format)
+avr-objcopy -R .eeprom -R .fuse -R .lock -R .signature -O ihex Mini_Project_2.elf  "Mini_Project_2.hex"
+Finished building: Mini_Project_2.hex
+ 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_2.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    8192 bytes (25.0% Full)
+(.text + .data + .bootloader)
+
+Data:         13 bytes (0.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
+17:26:08 **** Incremental Build of configuration Debug for project Mini_Project_2 ****
+make all 
+Invoking: Print Size
+avr-size --format=avr --mcu=atmega32 Mini_Project_2.elf
+AVR Memory Usage
+----------------
+Device: atmega32
+
+Program:    8192 bytes (25.0% Full)
+(.text + .data + .bootloader)
+
+Data:         13 bytes (0.6% Full)
+(.data + .bss + .noinit)
+
+
+Finished building: sizedummy
+ 
