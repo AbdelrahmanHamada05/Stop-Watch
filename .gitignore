@@ -1,0 +1,17 @@
+# Eclipse workspace state
+Eclipse_WS/.metadata/
+
+# Generated AVR build products
+**/Debug/
+**/Release/
+*.elf
+*.hex
+*.eep
+*.o
+*.d
+*.map
+*.lss
+
+# IDE-local files
+*.workspace
+*.launch
